@@ -121,7 +121,7 @@ export const jobs: ResumeJob[] = [
 ]
 
 export const values: ResumeValue[] = [
-  { label: 'AI System Engineering', description: 'Leveraged the lastest technologies from LLMs to craft high-quality, dependable results for teams.' },
+  { label: 'AI System Engineering', description: 'Leveraged the latest technologies from LLMs to craft high-quality, dependable results for teams.' },
   { label: 'Sales & Strategy',      description: 'Partnered with sales teams to create RFPs and deliver complex, six-figure project estimates.' },
   { label: 'Talent & Hiring',       description: 'Helped scale dev teams by crafting interview processes, screening candidates, and conducting interviews.' },
   { label: 'Agile Leadership',      description: 'Collaborated with project managers to establish Agile practices and lead stakeholder calls/demos.' },

@@ -76,7 +76,7 @@ export const workImageSrcSet = (id: string) =>
 
 export const workItems: WorkItem[] = [
   { url: "https://www.colorado.com/", title: "Colorado Tourism", solution: "Official State Tourism Website", tags: ["AI", "DMO", "Drupal", "Next.js", "Horizon"], image: 'photo-1464822759023-fed622ff2c3b' },
-  { url: "https://street-scene.vercel.app/", title: "Street Scene", solution: "Tuner Racing Game - Built by day, raced by night", tags: ["Game", "Three.js", "Project"], image: 'photo-1470229722913-7c0e2dbbafd3' },
+  { url: "https://streetscene.online/", title: "Street Scene", solution: "Tuner Racing Game - Built by day, raced by night", tags: ["Game", "Three.js", "Project"], image: 'photo-1470229722913-7c0e2dbbafd3' },
   { url: "https://www.fws.gov/", title: "U.S. Fish & Wildlife Service", solution: "Species management and tracking applications", tags: ["Drupal", "Government"], image: 'photo-1611689342806-0863700ce1e4' },
   { url: "https://project-classifieds.vercel.app/", title: "Project Classifieds", solution: "Project vehicle finder across Craigslist, Facebook, eBay and auction sites", tags: ["React", "Project"], image: 'photo-1494976388531-d1058494cdd8' },
   { url: "https://isaiah.app.link/", title: "Ask Isaiah", solution: "Faith-based AI assistant for connection, scripture and guidance", tags: ["AI", "React Native"], image: 'photo-1450558415837-1f5e21a17709' },
@@ -101,7 +101,7 @@ export const workItems: WorkItem[] = [
   { url: "https://www.wingstop.com/order/", title: "Wingstop", solution: "Order Ahead Application", tags: ["QSR", "Angular"], image: 'photo-1567620832903-9fc6debc209f' },
   { url: "https://order.portillos.com/", title: "Portillo's", solution: "Order Ahead Application", tags: ["QSR", "React"], image: 'photo-1733507100601-323ca84d7277' },
   { url: "https://petsmartcharities.org/", title: "PetSmart", solution: "Charity and Marketing Application", tags: ["Drupal", "Nonprofit"], image: 'photo-1450778869180-41d0601e046e' },
-  { url: "https://www.lorealtechincubator.com/colorandco", title: "L'Oreal", solution: "Real-time Beauty Salon Consultation Application", tags: ["React", "Retail"], image: 'photo-1555820585-c5ae44394b79' },
+  { url: "https://www.loreal.com/", title: "L'Oreal", solution: "Real-time Beauty Salon Consultation Application", tags: ["React", "Retail"], image: 'photo-1555820585-c5ae44394b79' },
   { url: "https://wearehathway.com/", title: "Hathway", solution: "Agency Marketing Platform", tags: ["React", "Agency"], image: 'photo-1568992687947-868a62a9f521' },
   { url: "https://www.kroger.com/", title: "Kroger", solution: "In-store Kiosk Order Application", tags: ["Retail", "Backbone"], image: 'photo-1601600576337-c1d8a0d1373c' },
   { url: "https://www.dairyqueen.com/en-us/app/", title: "Dairy Queen", solution: "Microsite and Email Campaigns", tags: ["QSR", "Custom Framework"], image: 'photo-1586985288206-3cdc4f67cd03' },
